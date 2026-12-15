@@ -165,10 +165,11 @@ The automated screening process generated **19 preliminary due diligence finding
 
 ## Deliverables
 
-All deliverables are generated programmatically by the Python analytical pipeline.
+The analytical pipeline generates the Word report, Excel supporting schedules, findings register, text report, and financial exhibits. A PDF version of the QoE report is also provided for convenient viewing.
 
 | Deliverable | Description |
 |---|---|
+| [Quality of Earnings Report (PDF)](outputs/Northstar_QoE_Report.pdf) | 15-page financial due diligence report |
 | [Quality of Earnings Report](outputs/Northstar_QoE_Report.docx) | 15-page financial due diligence report containing an executive summary, methodology, financial analysis, findings, conclusions, and supporting appendices |
 | [Excel Supporting Schedules](outputs/Northstar_FDD_Scorecard.xlsx) | 30 worksheets containing detailed financial and operational analyses |
 | [Automated Findings Register](outputs/Northstar_Automated_Findings.csv) | Structured register of preliminary due diligence findings |
@@ -180,33 +181,37 @@ The reporting module dynamically retrieves financial metrics from the analytical
 ## Repository Structure
 
 ```text
-Northstar_FDD_Project_Package/
+northstar-financial-due-diligence/
 ├── README.md
-├── requirements.txt
 ├── .gitignore
-│
+├── requirements.txt
 ├── run_northstar.py
-├── data_validation.py
-├── data_cleaning.py
-├── gl_reconciliation.py
-├── revenue_trends.py
-├── customer_analysis.py
-├── gross_margin_analysis.py
-├── ebitda_analysis.py
-├── qoe_adjustments.py
-├── adjustment_quality.py
-├── headcount_payroll.py
-├── kpi_summary.py
-├── automated_findings.py
-├── final_qoe_report.py
 │
-├── general_ledger.csv
-├── monthly_financials.csv
-├── customers.csv
-├── employees.csv
-├── adjustments.csv
+├── src/
+│   ├── __init__.py
+│   ├── adjustment_quality.py
+│   ├── automated_findings.py
+│   ├── customer_analysis.py
+│   ├── data_cleaning.py
+│   ├── data_validation.py
+│   ├── ebitda_analysis.py
+│   ├── final_qoe_report.py
+│   ├── gl_reconciliation.py
+│   ├── gross_margin_analysis.py
+│   ├── headcount_payroll.py
+│   ├── kpi_summary.py
+│   ├── qoe_adjustments.py
+│   └── revenue_trends.py
+│
+├── data/
+│   ├── adjustments.csv
+│   ├── customers.csv
+│   ├── employees.csv
+│   ├── general_ledger.csv
+│   └── monthly_financials.csv
 │
 └── outputs/
+    ├── Northstar_QoE_Report.pdf
     ├── Northstar_QoE_Report.docx
     ├── Northstar_QoE_Report.txt
     ├── Northstar_FDD_Scorecard.xlsx
@@ -216,6 +221,13 @@ Northstar_FDD_Project_Package/
         ├── monthly.png
         └── staffing.png
 ```
+
+| Directory | Purpose |
+|---|---|
+| `src/` | Financial analysis, data processing, automated findings, and report generation modules |
+| `data/` | Original synthetic financial and operational datasets |
+| `outputs/` | Financial due diligence reports and supporting analytical deliverables |
+| `outputs/exhibits/` | Programmatically generated financial visualizations |
 
 ## Running the Project
 
