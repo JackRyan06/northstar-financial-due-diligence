@@ -1,0 +1,53 @@
+adjustment_id,date,description,amount,management_classification,category,recurrence_indicator,management_rationale
+ADJ001,07/01/2025,Routine employee training: Annual employee compliance and skills training,83016.45,Add-back,HR,Recurring,Management believes the expense will not recur after the transaction.
+ADJ002,2025-09-11,Routine employee training: Annual employee compliance and skills training,29554.88,Add-back,HR,Recurring,Management believes the expense will not recur after the transaction.
+ADJ003,2023-03-02,Annual audit fees: Annual financial statement audit fees,275451.22,Add-back,Professional Fees,Recurring,Management views the item as unusual and non-core.
+ADJ004,2025-08-13,Owner personal travel: Owner family vacation charged to company card,97383.99,Add-back,Travel & Entertainment,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ005,2024-06-17,Board advisory fees: Quarterly advisory fees paid to external board members,18578.88,Add-back,Professional Fees,Recurring,Management considers the item outside normal operations.
+ADJ006,2025-04-18,Legal settlement: settlement related to a one-time contract dispute,425000.0,Add-back,Legal,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ007,2023-03-26,Owner personal travel: Owner family vacation charged to company card,20588.42,Add-back,Travel & Entertainment,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ008,2023-07-16,Facility relocation: Temporary moving and warehouse relocation costs,108568.07,Add-back,Restructuring,Non-recurring,Management views the item as unusual and non-core.
+ADJ009,2025-08-01,Owner compensation normalization: Adjustment to owner salary above market benchmark,46164.13,Add-back,Compensation,Normalization,Management considers the item outside normal operations.
+ADJ010,2025-02-09,ERP implementation consulting: Consultants supporting ERP implementation,73552.17,ADD-BACK,Consulting,Project-based,Management believes the expense will not recur after the transaction.
+ADJ011,2023-04-19,Routine employee training: Annual employee compliance and skills training,82155.47,Add-back,HR,Recurring,Management believes the expense will not recur after the transaction.
+ADJ012,2025-08-15,ERP implementation consulting: consultants supporting ERP implementation,210000.0,Add-back,Consulting,Project-based,Management considers the item outside normal operations.
+ADJ013,2024-09-14,Legal settlement: Settlement related to a one-time contract dispute,23141.34,Add-back,Legal,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ014,2025-10-02,Storm damage repair: Repair costs following a severe storm,145012.37,Add-back,Repairs,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ015,2025-09-12,Legal settlement: Settlement related to a one-time contract dispute,71628.37,Add-back,Legal,Non-recurring,Management views the item as unusual and non-core.
+ADJ016,2025-10-12,Cybersecurity remediation: Emergency remediation after isolated security incident,202853.46,Add-back,IT,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ017,2025-11-01,Legal settlement: Settlement related to a one-time contract dispute,27768.32,Add-back,legal,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ018,2025-06-13,Annual audit fees: Annual financial statement audit fees,160715.1,Add-back,Professional Fees,Recurring,Management views the item as unusual and non-core.
+ADJ019,2023-10-21,Cybersecurity remediation: Emergency remediation after isolated security incident,171482.02,Add-back,IT,Non-recurring,Management views the item as unusual and non-core.
+ADJ020,02/22/2025,Legal settlement: Settlement related to a one-time contract dispute,116815.97,Add-back,Legal,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ021,2025-08-25,Severance: Severance for eliminated management role,79713.92,Add-back,Restructuring,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ022,2024-05-25,Executive recruiting search: Executive search fee for newly created COO role,30694.29,ADD-BACK,Recruiting,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ023,2024-09-16,Cloud hosting costs: Monthly cloud hosting subscription used in normal operations,30230.07,Add-back,Software,Recurring,Management views the item as unusual and non-core.
+ADJ024,2025-10-05,Owner personal travel: Owner family vacation charged to company card,190942.59,Add-back,Travel & Entertainment,Non-recurring,Management considers the item outside normal operations.
+ADJ025,2025-03-17,Severance: Severance for eliminated management role,37496.91,Add-back,Restructuring,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ026,2025-07-25,ERP implementation consulting: Consultants supporting ERP implementation,43472.59,Add-back,Consulting,Project-based,Management believes the expense will not recur after the transaction.
+ADJ027,2024-10-25,Executive recruiting search: Executive search fee for newly created COO role,40502.67,Add-back,Recruiting,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ028,2025-01-18,Severance: Severance for eliminated management role,42438.34,Add-back,Restructuring,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ029,2024-12-28,ERP implementation consulting: Consultants supporting ERP implementation,78808.92,Add-back,Consulting,Project-based,Management considers the item outside normal operations.
+ADJ030,2025-04-17,Annual audit fees: Annual financial statement audit fees,142233.37,Add-back,Professional Fees,Recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ031,2025-06-22,Annual audit fees: Annual financial statement audit fees,114351.92,Add-back,Professional Fees,Recurring,Management considers the item outside normal operations.
+ADJ032,2024/01/25,Executive recruiting search: Executive search fee for newly created COO role,24800.38,Add-back,Recruiting,Non-recurring,Management considers the item outside normal operations.
+ADJ033,2025-11-10,Annual audit fees: Annual financial statement audit fees,151509.39,Add-back,Professional Fees,Recurring,Management views the item as unusual and non-core.
+ADJ034,2025-01-23,Executive recruiting search: Executive search fee for newly created COO role,120658.24,Add-back,Recruiting,Non-recurring,Management views the item as unusual and non-core.
+ADJ035,2023-03-25,Legal settlement: Settlement related to a one-time contract dispute,38507.56,Add-back,legal,Non-recurring,Management considers the item outside normal operations.
+ADJ036,2023-01-09,Annual audit fees: Annual financial statement audit fees,59356.03,Add-back,Professional Fees,Recurring,Management believes the expense will not recur after the transaction.
+ADJ037,2025-01-07,Owner personal travel: Owner family vacation charged to company card,49651.05,Add-back,Travel & Entertainment,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ038,2025-05-10,Executive recruiting search: Executive search fee for newly created COO role,239194.79,Add-back,Recruiting,Non-recurring,Management views the item as unusual and non-core.
+ADJ039,03/18/2023,Facility relocation: Temporary moving and warehouse relocation costs,229782.96,ADD-BACK,Restructuring,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ040,2023-05-28,Product launch campaign: Large campaign supporting a specific new product launch,83431.79,Add-back,Marketing,Project-based,Management considers the item outside normal operations.
+ADJ041,2025-03-17,Annual audit fees: Annual financial statement audit fees,31760.8,Add-back,Professional Fees,Recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ042,2025-03-21,Board advisory fees: Quarterly advisory fees paid to external board members,33385.47,Add-back,Professional Fees,Recurring,Management views the item as unusual and non-core.
+ADJ043,2025-09-18,Product launch campaign: Large campaign supporting a specific new product launch,417423.0,Add-back,Marketing,Project-based,Management believes the expense will not recur after the transaction.
+ADJ044,2025-05-02,Routine employee training: Annual employee compliance and skills training,28201.1,Add-back,HR,Recurring,Management believes the expense will not recur after the transaction.
+ADJ045,2025-09-13,Severance: Severance for eliminated management role,283400.27,Add-back,Restructuring,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ046,2023-02-17,Storm damage repair: Repair costs following a severe storm,177413.38,Add-back,Repairs,Non-recurring,Management views the item as unusual and non-core.
+ADJ047,2023-06-13,Cloud hosting costs: Monthly cloud hosting subscription used in normal operations,91584.1,Add-back,Software,Recurring,Management believes the expense will not recur after the transaction.
+ADJ048,2024-01-26,Storm damage repair: Repair costs following a severe storm,39365.91,Add-back,Repairs,Non-recurring,Management believes the expense will not recur after the transaction.
+ADJ049,2025-07-02,Cybersecurity remediation: Emergency remediation after isolated security incident,36320.53,Add-back,IT,Non-recurring,Management views the item as unusual and non-core.
+ADJ050,2024-06-17,Cloud hosting costs: Monthly cloud hosting subscription used in normal operations,127053.05,Add-back,Software,Recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ051,2025-10-07,Cybersecurity remediation: Emergency remediation after isolated security incident,35310.68,Add-back,IT,Non-recurring,Management proposes normalization to reflect go-forward earnings.
+ADJ052,2024-01-21,Severance: Severance for eliminated management role,152168.4,Add-back,Restructuring,Non-recurring,Management believes the expense will not recur after the transaction.

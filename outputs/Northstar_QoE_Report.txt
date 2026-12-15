@@ -1,0 +1,351 @@
+﻿FINANCIAL DUE DILIGENCE
+
+Quality of Earnings
+
+Northstar Distribution Co.
+
+Fiscal years 2023–2025   /   USD
+
+Prepared by Jack Ryan
+
+Independent Portfolio Project
+
+Simulated engagement
+
+Northstar is fictional. All financial and operating records are synthetic. The analysis provides no audit assurance or investment recommendation.
+
+Executive Summary
+
+This analysis evaluates Northstar’s financial performance, earnings quality, customer revenue sustainability, and workforce costs for 2023–2025. In 2025, Northstar’s general ledger revenue grew by 7.14% to $25.5 million. Gross margin fell by 1.57 percentage points to 34.17%.
+
+Management-reported EBITDA fell by 63.37% to $751,369.59. Adjusted EBITDA grew by 10.71% year over year, from $2,361,911.40 in 2024 to $2,614,981.76 in 2025. Of 2025 adjusted EBITDA, $1,863,612.17 (71.27%) came from provisionally accepted add-backs. In 2025, management proposed $3,766,930.17 in adjustments, equivalent to 501.34% of reported EBITDA, indicating substantial dependence on management’s normalization assumptions. The non-recurring nature of the provisional add-backs and their supporting documentation require further verification. Independent substantiation is particularly important for Northstar, as reported earnings deteriorated while adjusted earnings suggest improvement. After screening, 8 adjustments for 2025 totaling $1,128,589.52 remain unresolved. Across 2023–2025, recurring expenses accounted for 25.73% of proposed adjustment dollars. These were excluded from adjusted EBITDA under the screening methodology. Their inclusion would require evidence that they do not represent ongoing operating costs.
+
+Northstar retained 92.59% of its 2024 customers, losing 10 customers in 2025. Revenue from the prior-year customer cohort fell by 6.56%, corresponding to net revenue retention of 93.44%, while overall revenue grew by 7.14%. Meanwhile, year-end headcount grew by 20.83% to 116 employees. Annualized year-end base payroll grew by 21.26%, exceeding revenue growth by 14.13 percentage points and raising concerns about operating leverage and cost sustainability.
+
+GL-calculated EBITDA exceeded management-reported EBITDA by a net $24,200.00 from 2023 through 2025. Absolute monthly differences totaled $48,200.00. These discrepancies require further investigation before the two measures can be fully reconciled.
+
+Scope and Methodology
+
+I undertook this project to enhance my knowledge of Python and pandas while exploring my interest in transaction advisory. To simulate a financial due diligence engagement, I used ChatGPT to generate synthetic datasets and a project framework. I used Python to develop a reproducible analytical workflow. All data used in this project are synthetic, and Northstar is a fictional company.
+
+The analysis covers 2023–2025. I used five original datasets.
+
+- general_ledger.csv records all transactions from 2023 through 2025.
+
+- monthly_financials.csv contains monthly reported revenue, COGS, gross profit, operating expenses, and EBITDA.
+
+- employees.csv includes department, base salary, employment status, and hire and termination dates.
+
+- customers.csv includes industry, region, and credit terms.
+
+- adjustments.csv contains management’s proposed EBITDA adjustments and supporting rationale.
+
+Validation, reconciliation and adjustments
+
+The synthetic datasets intentionally included data quality issues. Before cleaning, I identified duplicate transactions, checked for missing values, and reviewed customer and employee identifiers. Data preparation included removing duplicate GL entries, standardizing date formats and department labels (e.g., “It” to “IT”), and checking merge cardinality to reduce the risk of duplicate records during joins.
+
+After cleaning the data, I aggregated general ledger transactions by month and account classification, calculated financial performance measures, and compared them with management-reported monthly financials. I initially screened for absolute monthly differences greater than $5,000 in revenue, COGS, gross profit, operating expenses, or EBITDA. The automated findings module separately flagged absolute monthly EBITDA differences greater than $1,000. Neither threshold represents formal materiality. Signed and absolute differences were evaluated separately, and reconciliation discrepancies were not treated as automatic EBITDA add-backs.
+
+I then classified management’s proposed adjustments as “accepted,” “rejected,” or “needs review.” Items classified by management as non-recurring and outside the Travel & Entertainment category were provisionally accepted under a rules-based screening procedure. Recurring expenses were rejected because removing ongoing operating costs risks overstating sustainable earnings. Remaining adjustments were left for further review. These classifications were not independently substantiated. I evaluated adjustment intensity, recurrence, acceptance rates by count and dollars, and adjustment categories, and performed a sensitivity analysis using varying proportions of provisionally accepted adjustments.
+
+Scope and Methodology (continued)
+
+Revenue, profitability and customer retention
+
+Revenue analysis used aggregated annual and monthly totals to evaluate growth rates, high and low revenue months, and significant month-to-month movements. EBITDA analysis included annual and monthly results, margins, and trailing twelve-month GL-calculated EBITDA. Management-reported EBITDA was used as the baseline for the adjusted EBITDA bridge.
+
+I classified customers as new, lost, or existing by comparing their revenue in 2024 and 2025. Existing customers were further classified as existing-growth, approximately flat, or existing-decline using separate medians for positive and negative revenue growth rates. Growth at or above the positive median qualified as existing-growth. Growth at or below the negative median qualified as existing-decline. Rates between these thresholds were approximately flat. I used the 2024 revenue-generating customer cohort to calculate customer retention, net revenue retention (NRR), and gross revenue retention (GRR). NRR includes expansion revenue from retained customers, while GRR excludes it. Both measure annual customer revenue rather than contractual recurring revenue. I evaluated individual customer and industry concentration, distinguishing consolidated revenue from matched customer revenue where applicable. Gross margin analysis evaluated both consolidated and customer-level profitability.
+
+Headcount and annualized payroll
+
+I analyzed Northstar’s employee data to evaluate headcount, payroll, and labor efficiency. Unique employee IDs were used to distinguish employees who shared names. I counted employees hired on or before year-end whose termination date was blank or after that year-end. Payroll was estimated using annualized base salaries for employees active at year-end, rather than actual historical payroll expense. Historical salary changes were not independently available. Revenue per year-end employee was calculated as a workforce efficiency indicator rather than a direct measure of individual productivity.
+
+Automated findings and scope limitations
+
+Finally, I created an automated findings module containing 17 predefined screening rules. When a rule’s threshold or condition is met, the module generates a finding with its predetermined severity, category, financial impact, recommendation, and analytical source. These findings are indicators for further investigation rather than confirmed financial misstatements. Appendix A3 documents all 17 screening criteria.
+
+This project focuses on historical quality of earnings (QoE), revenue sustainability, customer concentration, workforce costs, and EBITDA normalization. Net working capital, debt and debt-like items, cash flow and cash conversion, tax due diligence, independent verification of management adjustments, valuation, and transaction pricing were outside its scope.
+
+Data integrity and reconciliation
+
+The ledger covers 01/01/2023 through 12/31/2025. The reconciliation matched 36 monthly periods from 2023-01 to 2025-12.
+
+Table 1   /   Source inventory before cleaning
+
+Dataset             Rows    Columns
+General ledger      15,066  9      
+Monthly financials  36      6      
+Customers           150     6      
+Employees           134     8      
+Adjustments         52      8      
+
+Ledger preparation
+
+Removing 4 exact duplicates left 15,062 entries. The raw ledger had 0 missing account names and 38 blank departments. The cleaning rules assigned 34 departments based on account category (Sales for revenue and Operations for COGS). 4 remain open.
+
+The pipeline parsed dates, trimmed vendor and customer fields, standardized customer IDs and department names, and aligned adjustment labels. The workbook lists excluded and unresolved rows.
+
+Table 2   /   Monthly EBITDA exceptions in USD
+
+Period   Management     GL             GL less reported
+2024-03  $103,335.77    $110,835.77    $7,500.00       
+2025-04  ($287,549.44)  ($299,549.44)  ($12,000.00)    
+2025-09  $144,867.82    $151,067.82    $6,200.00       
+2025-12  $265,660.61    $288,160.61    $22,500.00      
+
+Difference across all months
+
+GL less reported EBITDA totaled $24,200.00 net and $48,200.00 in absolute differences. Net differences were $98,500.00 for revenue, $0.00 for cost of goods sold and $74,300.00 for operating expenses.
+
+These differences require reconciliation to source records. They do not enter the add-back bridge. The comparison provides no independent verification.
+
+Financial performance
+
+GL sales rose from $22.00m to $25.50m. Monthly revenue peaked at $2,587,699.97 in 2025-12. The lowest monthly GL EBITDA was ($299,549.44) in 2025-04.
+
+Table 3   /   Consolidated performance in USD
+
+Measure             2023            2024            2025          
+GL revenue          $21,999,999.96  $23,800,000.09  $25,498,500.00
+Revenue growth      —               8.18%           7.14%         
+Cost of goods sold  $14,155,355.04  $15,293,880.46  $16,786,801.64
+Gross profit        $7,844,644.92   $8,506,119.63   $8,711,698.36 
+Gross margin        35.66%          35.74%          34.17%        
+Margin change       —               +0.08 pp        -1.57 pp      
+Reported EBITDA     $1,837,950.55   $2,051,238.41   $751,369.59   
+Reported margin     8.35%           8.62%           2.95%         
+
+Figure 1   /   Monthly ledger results and trailing twelve months
+
+Trailing GL EBITDA starts after twelve months and ends at $768,069.59. Reported EBITDA comes from management. Both EBITDA margins in this report use GL revenue.
+
+Customer retention and profitability
+
+Active customers increased from 135 to 140. Northstar retained 125 customers (92.59%). Net revenue retention was 93.44% and gross retention, which excludes expansion, was 90.43%. These measures track annual sales, not contracts.
+
+Table 4   /   Matched accounts by sales movement
+
+Classification      Count  2024            2025            Change         
+Approximately flat  62     $10,620,534.25  $10,621,304.39  $770.14        
+Existing-decline    31     $5,761,534.05   $4,956,463.22   ($805,070.83)  
+Existing-growth     32     $6,068,730.63   $6,661,842.85   $593,112.22    
+Lost                10     $1,349,201.16   $0.00           ($1,349,201.16)
+New                 15     $0.00           $3,160,389.54   $3,160,389.54  
+
+Concentration and gross profit
+
+Shares use $25,400,000.00 of matched 2025 revenue. Consolidated GL sales were $25,498,500.00, a difference of $98,500.00. Healthcare was the largest industry at 21.48% versus 22.79% in 2024.
+
+Table 5   /   Largest 2025 accounts by matched sales
+
+Account  Sales          Share  Gross profit  Margin
+C1000    $1,282,446.02  5.05%  $423,144.21   33.00%
+C1002    $867,699.03    3.42%  $303,081.41   34.93%
+C1003    $749,914.11    2.95%  $269,787.22   35.98%
+C1004    $668,665.60    2.63%  $229,443.14   34.31%
+C1005    $553,997.81    2.18%  $192,117.04   34.68%
+
+Three-year customer screen
+
+3 accounts met both cutoffs across 2023 through 2025, with total sales at or above $614,021.97 and gross margin at or below 34.49%. C1008 recorded $1,359,786.45 at 21.71%. C1012 recorded $622,727.65 at 21.40%. C1059 recorded $631,703.81 at 34.41%.
+
+Quality of earnings
+
+The bridge adds only provisionally accepted items to management EBITDA. GL figures provide a separate comparison. Review and rejected amounts are excluded. No independent review has substantiated the add-backs. Adjusted EBITDA remains an estimate.
+
+Table 6   /   Annual EBITDA bridge and comparison in USD
+
+Measure                      2023           2024           2025         
+GL EBITDA                    $1,837,950.55  $2,058,738.41  $768,069.59  
+GL less reported             $0.00          $7,500.00      $16,700.00   
+Management proposals         $1,338,321.02  $565,343.91    $3,766,930.17
+Needs review                 $104,020.21    $78,808.92     $1,128,589.52
+Rejected                     $508,546.82    $175,862.00    $774,728.48  
+Reported EBITDA              $1,837,950.55  $2,051,238.41  $751,369.59  
+Plus provisional items       $725,753.99    $310,672.99    $1,863,612.17
+Adjusted EBITDA              $2,563,704.54  $2,361,911.40  $2,614,981.76
+Reported growth              —              11.60%         -63.37%      
+Adjusted growth              —              -7.87%         10.71%       
+EBITDA uplift                39.49%         15.15%         248.03%      
+Reported margin              8.35%          8.62%          2.95%        
+Adjusted margin              11.65%         9.92%          10.26%       
+Margin uplift                +3.30 pp       +1.31 pp       +7.31 pp     
+Add-backs / adjusted EBITDA  28.31%         13.15%         71.27%       
+
+Figure 2   /   Reported and adjusted EBITDA
+
+In 2025, provisional items increased the margin by 7.31 percentage points. They represented 71.27% of adjusted EBITDA.
+
+Adjustment quality
+
+The screen provisionally accepts non-recurring expenses outside Travel & Entertainment, rejects recurring expenses and leaves other proposals open. Professional Fees led proposed dollars at $987,342.18 across all years.
+
+Table 7   /   Management proposals and provisional acceptance
+
+Measure                   2023           2024         2025         
+Proposed                  $1,338,321.02  $565,343.91  $3,766,930.17
+Growth                    —              -57.76%      566.31%      
+Share of reported EBITDA  72.82%         27.56%       501.34%      
+Accepted by count         45.45%         60.00%       45.16%       
+Accepted by value         54.23%         54.95%       49.47%       
+Open items                2              1            8            
+
+Table 8   /   Management recurrence labels across all years
+
+Label          Count  Amount         Share 
+Non-recurring  29     $3,258,605.20  57.46%
+Recurring      16     $1,459,137.30  25.73%
+Project-based  6      $906,688.47    15.99%
+Normalization  1      $46,164.13     0.81% 
+
+Repeated descriptions and open proposals
+
+4 descriptions appear in the recurring expense schedule. Annual audit fees appeared 7 times ($935,377.83). Cloud hosting costs appeared 3 times ($248,867.22). Routine employee training appeared 4 times ($222,927.90). Board advisory fees appeared 2 times ($51,964.35).
+
+Across all years, 11 open proposals total $1,311,418.65. The workbook lists management’s rationale for each.
+
+Table 9   /   EBITDA by share of provisional dollars retained
+
+Measure        2023           2024           2025         
+0% retained    $1,837,950.55  $2,051,238.41  $751,369.59  
+25% retained   $2,019,389.05  $2,128,906.66  $1,217,272.63
+50% retained   $2,200,827.55  $2,206,574.91  $1,683,175.68
+75% retained   $2,382,266.04  $2,284,243.15  $2,149,078.72
+100% retained  $2,563,704.54  $2,361,911.40  $2,614,981.76
+
+These scenarios vary only the share of provisional items included. They assign no probability to recovery and leave open proposals outside earnings.
+
+Headcount and payroll
+
+Annualized payroll sums base salaries for employees on staff at year-end. It excludes bonuses and does not measure actual expense incurred during the year. Revenue per year-end employee is a staffing ratio, not individual productivity.
+
+Table 10   /   Workforce and annualized base salaries
+
+Measure                2023           2024           2025          
+Hires                  10             13             26            
+Terminations           7              5              6             
+Ending headcount       88             96             116           
+Headcount growth       —              9.09%          20.83%        
+Annualized base pay    $7,623,478.23  $8,269,119.44  $10,027,327.99
+Average salary         $86,630.43     $86,136.66     $86,442.48    
+Revenue per employee   $250,000.00    $247,916.67    $219,814.66   
+Base pay / GL revenue  34.65%         34.74%         39.33%        
+
+Figure 3   /   Year-over-year growth
+
+Table 11   /   Department headcount and annualized pay in USD millions
+
+Department  2023 staff / pay  2024 staff / pay  2025 staff / pay
+Executive   8  /  $1.31m      8  /  $1.31m      11  /  $1.84m   
+Finance     13  /  $1.15m     15  /  $1.33m     19  /  $1.64m   
+HR          8  /  $0.62m      9  /  $0.67m      9  /  $0.66m    
+IT          10  /  $0.95m     11  /  $1.04m     12  /  $1.13m   
+Operations  25  /  $1.65m     27  /  $1.78m     35  /  $2.33m   
+Sales       24  /  $1.95m     26  /  $2.14m     30  /  $2.43m   
+
+Annualized pay grew 21.26% against revenue growth of 7.14%, a gap of 14.13 percentage points.
+
+Key due diligence findings
+
+Custom thresholds flagged 19 items (6 high, 13 medium, 0 low, 0 informational). These preliminary screens do not establish misstatement. Several flags concern the same dollars, so impacts cannot be added.
+
+Table 12   /   Screening results by severity
+
+Category           High  Medium  Low  Informational
+Customers          0     5       0    0            
+Adjustments        3     1       0    0            
+GL Reconciliation  0     4       0    0            
+Profitability      2     1       0    0            
+Payroll            1     2       0    0            
+
+High severity   /   Impact and follow-up
+
+F008-2025  •  Profitability    Reported EBITDA fell to $751,369.59 in 2025. Investigate changes in customers and their profitability. Additionally, investigate COGS, operating expenses, and margin deterioration.
+
+F009-2025  •  Profitability    2025 reported EBITDA was $751,369.59 while adjusted EBITDA was $2,614,981.76. Investigate internal reporting and which transactions are included/excluded from internal EBITDA calculation. Investigate the sustainability of these EBITDA adjustments.
+
+F011-2025  •  Adjustments    2025 has $3,766,930.17 of proposed adjustments, with $1,863,612.17 being provisionally accepted. Investigate internal reporting and which transactions are included/excluded from internal EBITDA calculation. Request supporting documentation for proposed add-backs
+
+F012-2025  •  Adjustments    $1,863,612.17 of $2,614,981.76 adjusted EBITDA in 2025 were provisionally accepted adjustments. Independently substantiate provisionally accepted add-backs and assess the sensitivity of normalized earnings to their exclusion.
+
+F013  •  Adjustments    Management proposes that 16 recurring transactions, totalling $1,459,137.30 should be add-backs. Investigate internal reporting standards, and why management believes these recurring expenses should be added back.
+
+F015-2025  •  Payroll    Annualized payroll grew by 21.26% in 2025, while revenue only grew by 7.14%. Investigate changes in headcount, salary adjustments, and promotions.
+
+Medium severity
+
+The CSV includes full observations and follow-up. Medium flags by category include Customers (5), GL Reconciliation (4), Payroll (2), Profitability (1), Adjustments (1).
+
+Conclusion
+
+The sustainability of Northstar’s earnings remains uncertain. In 2025, GL revenue grew by 7.14%, while management-reported EBITDA fell by 63.37%. Operating expenses such as consulting fees, legal fees, and the owner’s personal travel warrant further investigation, but their contribution to the earnings decline has not been established. The divergence between reported and adjusted EBITDA raises questions about whether historical reported earnings reflect sustainable operating performance. Northstar’s adjusted EBITDA is heavily dependent on provisionally accepted add-backs that require further substantiation. The 2025 sensitivity analysis shows EBITDA of approximately $751,370 without add-backs, $1,683,176 with 50% of provisionally accepted adjustments, and $2,614,982 with all provisionally accepted adjustments. The 50% scenario illustrates sensitivity to adjustment acceptance. It is not an independently supported estimate of normalized earnings.
+
+Operational sustainability is mixed. Gross revenue retention of 90.43% and net revenue retention of 93.44% indicate that expansion revenue from retained customers partially offset customer losses and contraction, but the existing customer cohort still generated less revenue than in the prior year. Workforce expansion is another area of concern. Headcount growth outpaced revenue growth, and annualized year-end base payroll represented 39.33% of annual GL revenue. Continued workforce expansion without corresponding revenue growth could place further pressure on operating margins.
+
+Further diligence should prioritize obtaining invoices, contracts, and prior-year expense histories to substantiate proposed add-backs. Other priorities include reconciling GL-calculated and management-reported EBITDA, including the unresolved $22,500.00 difference in December 2025, and investigating customer revenue trends and workforce costs. Until these matters are addressed, the sustainability of Northstar’s adjusted earnings remains uncertain, and the calculated adjusted EBITDA should not be treated as independently verified normalized earnings.
+
+Appendix   /   Supporting schedules
+
+A1   /   Largest proposals across all years
+
+ID      Year  Description              Amount       Screen      
+ADJ006  2025  Legal settlement         $425,000.00  Accepted    
+ADJ043  2025  Product launch campaign  $417,423.00  Needs Review
+ADJ045  2025  Severance                $283,400.27  Accepted    
+
+Accepted denotes provisional treatment throughout the schedules.
+
+A2   /   Share of matched sales by industry
+
+Industry           2024    2025  
+Healthcare         22.79%  21.48%
+Food & Beverage    13.02%  13.78%
+Automotive         12.19%  13.22%
+Consumer           13.85%  12.12%
+Technology         9.40%   11.63%
+Construction       12.65%  10.89%
+Industrial         8.64%   8.46% 
+Business Services  7.45%   8.43% 
+
+How to trace the report
+
+Northstar_FDD_Scorecard.xlsx contains the underlying schedules. Filter Reconciliation by period to compare each statement line. Monthly GL includes trailing EBITDA. Customer margins uses account and year as the combined key.
+
+Use adjustment ID to trace items from Largest proposals or Open proposals to Adjustments. Use finding ID to locate the corresponding record in Northstar_Automated_Findings.csv.
+
+USD amounts in parentheses are negative. A dash indicates unavailable data. Percentage-point changes compare rates directly. Growth for the opening period is unavailable.
+
+Automated Due Diligence Screening Criteria
+
+Growth rates compare consecutive years. Customer retention uses the prior-year cohort. Concentration is tested for 2024 and 2025. Changes in rates use percentage points (pp).
+
+A3   /   Revenue, customers and profitability
+
+Rule ID  Risk Indicator                 Trigger Condition                                            Severity  Analytical Source              
+F001     Revenue deterioration          Annual revenue growth < 0%                                   High      Revenue trends / KPI summary   
+F002     Customer retention risk        Annual customer retention < 95%                              Medium    KPI summary                    
+F003     Existing customer contraction  Net revenue retention < 100%                                 Medium    KPI summary                    
+F004     Customer revenue erosion       Gross revenue retention < 95%                                Medium    KPI summary                    
+F005     Industry concentration         Industry share of annual matched customer revenue > 20%      Medium    Customer analysis              
+F006     Individual concentration       Customer share of annual consolidated GL revenue > 10%       High      Customer analysis / KPI summary
+F007     Gross margin compression       Annual gross margin change ≤ −1 pp                           Medium    Gross margin analysis          
+F008     EBITDA deterioration           Reported EBITDA growth ≤ −20%                                High      KPI summary                    
+F009     Divergent earnings trends      Reported EBITDA growth < 0% and adjusted EBITDA growth > 0%  High      KPI summary                    
+
+Screening criteria (continued)
+
+A3   /   Reconciliation, adjustments and workforce
+
+Rule ID  Risk Indicator                  Trigger Condition                                                    Severity  Analytical Source 
+F010     Reconciliation discrepancy      Absolute monthly difference between GL and reported EBITDA > $1,000  Medium    GL reconciliation 
+F011     Adjustment intensity            Annual proposals as a share of reported EBITDA > 100%                High      Adjustment quality
+F012     Add-back reliance               Provisionally accepted items > 30% of adjusted EBITDA                High      KPI summary       
+F013     Recurring add-backs             Recurring expenses > 20% of all proposed dollars across all years    High      Adjustment quality
+F014     Unresolved proposals            Needs-review items > 20% of all proposed dollars across all years    Medium    Adjustment quality
+F015     Excess payroll growth           Annualized payroll growth less revenue growth > 5 pp                 High      KPI summary       
+F016     Labor efficiency deterioration  Growth in revenue per year-end employee ≤ −10%                       Medium    KPI summary       
+F017     Excess headcount growth         Headcount growth less revenue growth > 10 pp                         Medium    KPI summary       
+
+Interpreting the screening results
+
+These custom criteria apply to this simulated engagement. They do not represent standard financial due diligence or audit materiality thresholds. Severity levels reflect predetermined analytical judgments. A trigger warrants further investigation and does not confirm a misstatement. An untriggered rule does not establish the absence of financial risk.

@@ -1,0 +1,151 @@
+customer_id,customer_name,industry,region,credit_terms_days,customer_since
+C1000,Pioneer Systems 1,Food & Beverage,West,30,2021-07-08
+C1001,Oakridge Industries 2,Healthcare,Northeast,30,2020-12-07
+C1002,Riverton Group 3,Automotive,Midwest,30,2019-11-13
+C1003,Metro Products 4,Construction,West,45,2019-01-10
+C1004,Pioneer Group 5,Healthcare,Northeast,45,2014-06-24
+C1005,Keystone Holdings 6,Healthcare,Northeast,60,2019-07-03
+C1006,Keystone Systems 7,Construction,Midwest,45,2014-05-11
+C1007,  Frontier Holdings 8 ,Consumer,Southeast,30,2017-02-21
+C1008,Cedar Supply 9,Healthcare,Southeast,60,2017-07-14
+C1009,Ironwood Industries 10,Consumer,West,45,2014-08-01
+C1010,Quarry Partners 11,Automotive,Midwest,60,2017-10-14
+C1011,Delta Group 12,Healthcare,Northeast,30,2018-02-05
+C1012,Oakridge Partners 13,Construction,midwest,45,2017-12-12
+C1013,Trident Systems 14,Industrial,Midwest,30,2016-07-01
+C1014,Evergreen Systems 15,Healthcare,Southeast,45,2020-06-09
+C1015,Ironwood Industries 16,Consumer,West,30,2014-10-26
+C1016,Metro Partners 17,Consumer,West,30,2016-04-23
+C1017,Keystone Systems 18,Automotive,Northeast,30,2014-10-08
+C1018,Northfield Products 19,Automotive,West,60,2021-03-16
+C1019,Keystone Supply 20,Food & Beverage,Midwest,30,2018-06-05
+C1020,Metro Holdings 21,Consumer,Southeast,45,2015-07-08
+C1021,Ironwood Products 22,Technology,Southeast,45,2020-04-01
+C1022,Harbor Solutions 23,Automotive,Northeast,30,2019-06-07
+C1023,Quarry Systems 24,Industrial,Southeast,60,2014-06-01
+C1024,Delta Solutions 25,Technology,Northeast,45,2016-02-21
+C1025,Keystone Products 26,Automotive,Northeast,45,2016-09-17
+C1026,Oakridge Industries 27,Healthcare,Southeast,60,2020-12-19
+C1027,Harbor Supply 28,Healthcare,Midwest,60,2015-05-19
+C1028,Trident Solutions 29,Industrial,Southeast,45,2014-06-01
+C1029,Quarry Supply 30,Industrial,Southwest,30,2020-01-21
+C1030,Pioneer Holdings 31,Industrial,Southwest,45,2021-01-03
+C1031,Beacon Group 32,Healthcare,West,30,2015-10-03
+C1032,Trident Holdings 33,Consumer,West,45,2021-07-08
+C1033,Harbor Industries 34,Industrial,Southeast,45,2022-11-13
+C1034,Lakeview Group 35,Food & Beverage,West,45,2021-07-07
+C1035,Oakridge Group 36,Automotive,West,45,2021-10-11
+C1036,Riverton Industries 37,Automotive,Northeast,30,2017-10-26
+C1037,Summit Systems 38,Consumer,Midwest,45,2014-05-09
+C1038,Oakridge Holdings 39,Food & Beverage,Northeast,60,2017-02-21
+C1039,Apex Supply 40,Automotive,Northeast,60,2019-01-06
+C1040,Evergreen Industries 41,Healthcare,Southeast,45,2021-10-27
+C1041,Metro Industries 42,Industrial,Midwest,30,2020-06-16
+C1042,Pioneer Products 43,Technology,Midwest,30,2016-01-17
+C1043,Delta Supply 44,Construction,West,45,2022-07-06
+C1044,  Keystone Partners 45 ,Automotive,Southeast,45,2017-05-16
+C1045,Ironwood Partners 46,Healthcare,West,60,2015-09-21
+C1046,Northfield Industries 47,Business Services,Midwest,30,2022-08-07
+C1047,Apex Supply 48,Construction,West,45,2022-03-21
+C1048,Summit Systems 49,Automotive,Northeast,45,2021-07-06
+C1049,Northfield Solutions 50,Construction,Northeast,45,2019-05-26
+C1050,Northfield Industries 51,Technology,Midwest,60,2021-01-24
+C1051,Trident Products 52,Automotive,Southwest,60,2017-06-15
+C1052,Granite Products 53,Consumer,Southeast,30,2018-07-25
+C1053,Quarry Industries 54,Food & Beverage,Southwest,45,2015-01-24
+C1054,Northfield Partners 55,Technology,West,45,2016-06-11
+C1055,Trident Products 56,Construction,Southwest,60,2019-02-28
+C1056,Pioneer Supply 57,Business Services,West,45,2018-01-27
+C1057,Northfield Systems 58,Consumer,Southeast,60,2017-05-28
+C1058,Riverton Group 59,Business Services,Southwest,45,2022-06-24
+C1059,Quarry Group 60,Healthcare,Southwest,30,2016-04-15
+C1060,Evergreen Products 61,Food & Beverage,Southeast,60,2014-03-16
+C1061,Beacon Systems 62,Technology,West,30,2017-02-05
+C1062,Delta Systems 63,Healthcare,Southwest,30,2014-10-06
+C1063,Trident Solutions 64,Construction,Midwest,60,2015-04-12
+C1064,Metro Supply 65,Automotive,Southeast,30,2015-04-04
+C1065,Ironwood Holdings 66,Business Services,Southeast,45,2019-03-04
+C1066,Metro Industries 67,Construction,Midwest,45,2020-09-05
+C1067,Trident Solutions 68,Business Services,Northeast,30,2018-03-27
+C1068,Cedar Systems 69,Technology,west,45,2016-02-08
+C1069,Ironwood Industries 70,Food & Beverage,Midwest,45,2022-04-28
+C1070,Evergreen Supply 71,Food & Beverage,Northeast,30,2020-02-28
+C1071,Lakeview Systems 72,Healthcare,Southwest,30,2014-08-28
+C1072,Granite Holdings 73,Healthcare,Midwest,30,2018-11-20
+C1073,Evergreen Group 74,Industrial,West,45,2020-06-13
+C1074,Lakeview Holdings 75,Consumer,Southwest,30,2014-03-02
+C1075,Apex Partners 76,Construction,Southwest,45,2019-05-06
+C1076,Metro Supply 77,Consumer,Northeast,30,2020-10-28
+C1077,Riverton Partners 78,Technology,Northeast,45,2020-08-16
+C1078,Evergreen Supply 79,Technology,Southwest,30,2022-03-10
+C1079,Oakridge Holdings 80,Technology,Southwest,30,2015-03-01
+C1080,Riverton Supply 81,Automotive,Northeast,60,2018-05-01
+C1081,Harbor Products 82,Healthcare,West,45,2019-07-02
+C1082,Keystone Partners 83,Construction,Southeast,45,2022-06-04
+C1083,Summit Holdings 84,Technology,Northeast,30,2022-07-15
+C1084,Lakeview Products 85,Technology,Northeast,45,2020-03-09
+C1085,Lakeview Supply 86,Business Services,Northeast,45,2016-09-14
+C1086,Delta Solutions 87,Consumer,Northeast,45,2017-08-20
+C1087,Lakeview Group 88,Business Services,West,30,2020-06-06
+C1088,Riverton Partners 89,Industrial,Midwest,45,2015-09-17
+C1089,Summit Group 90,Food & Beverage,Southeast,60,2019-09-12
+C1090,Beacon Holdings 91,Business Services,Midwest,60,2014-10-28
+C1091,Oakridge Group 92,Technology,Northeast,60,2014-10-24
+C1092,Northfield Industries 93,Industrial,Southwest,45,2019-04-23
+C1093,  Northfield Group 94 ,Construction,Southwest,30,2015-07-04
+C1094,Harbor Group 95,Healthcare,Southwest,45,2016-07-14
+C1095,Evergreen Products 96,Business Services,Northeast,30,2021-04-25
+C1096,Quarry Supply 97,Consumer,Northeast,45,2021-10-06
+C1097,Cedar Group 98,Industrial,Northeast,30,2018-11-27
+C1098,Evergreen Group 99,Consumer,Midwest,30,2020-05-12
+C1099,Granite Solutions 100,Technology,Midwest,60,2019-09-19
+C1100,Lakeview Systems 101,Consumer,Southeast,60,2022-06-16
+C1101,Juniper Supply 102,Technology,Southeast,30,2018-12-07
+C1102,Juniper Holdings 103,Technology,Southeast,30,2018-02-24
+C1103,Lakeview Partners 104,Healthcare,Northeast,45,2019-12-06
+C1104,Juniper Supply 105,Construction,Northeast,30,2019-09-22
+C1105,Lakeview Systems 106,Construction,West,30,2021-02-09
+C1106,Granite Industries 107,Healthcare,Southwest,30,2022-04-25
+C1107,Northfield Holdings 108,Food & Beverage,Southwest,45,2014-04-25
+C1108,Trident Systems 109,Consumer,Southwest,60,2021-01-28
+C1109,Summit Group 110,Consumer,West,30,2019-12-05
+C1110,Ironwood Solutions 111,Healthcare,Midwest,60,2017-02-13
+C1111,Delta Industries 112,Food & Beverage,Southeast,45,2015-05-21
+C1112,Quarry Products 113,Automotive,West,30,2015-06-25
+C1113,Juniper Solutions 114,Food & Beverage,Midwest,30,2021-04-14
+C1114,Metro Products 115,Healthcare,Southwest,45,2016-07-28
+C1115,Juniper Holdings 116,Industrial,Midwest,60,2015-07-03
+C1116,Beacon Supply 117,Consumer,West,60,2020-12-20
+C1117,Northfield Partners 118,Business Services,West,45,2020-08-09
+C1118,Apex Solutions 119,Industrial,Midwest,45,2014-03-26
+C1119,Trident Supply 120,Technology,Southwest,60,2016-05-27
+C1120,Riverton Products 121,Business Services,Midwest,30,2020-10-27
+C1121,Trident Systems 122,Automotive,Northeast,30,2022-04-12
+C1122,Evergreen Products 123,Consumer,Southwest,45,2019-03-13
+C1123,Pioneer Holdings 124,Consumer,Southeast,45,2019-10-17
+C1124,Summit Products 125,Healthcare,West,60,2015-12-17
+C1125,Juniper Products 126,Business Services,Northeast,30,2018-02-23
+C1126,Trident Partners 127,Construction,West,30,2014-10-22
+C1127,Quarry Products 128,Industrial,Southeast,30,2017-06-09
+C1128,Pioneer Products 129,Construction,West,30,2021-05-09
+C1129,Ironwood Solutions 130,Industrial,Southeast,45,2022-08-25
+C1130,Granite Supply 131,Technology,Southeast,60,2019-08-09
+C1131,Lakeview Products 132,Automotive,Midwest,45,2020-03-19
+C1132,Frontier Industries 133,Business Services,Southeast,30,2016-03-24
+C1133,Northfield Supply 134,Food & Beverage,Southwest,30,2014-08-25
+C1134,Apex Systems 135,Business Services,Northeast,30,2019-10-01
+C1135,Ironwood Systems 136,Business Services,Northeast,45,2018-12-15
+C1136,Pioneer Partners 137,Technology,Midwest,30,2022-01-22
+C1137,Summit Supply 138,Automotive,Southwest,30,2016-10-02
+C1138,Trident Holdings 139,Healthcare,Midwest,60,2019-09-03
+C1139,Evergreen Industries 140,Healthcare,West,45,2022-12-11
+C1140,Apex Group 141,Industrial,West,45,2020-12-03
+C1141,Evergreen Systems 142,Food & Beverage,Midwest,45,2022-01-01
+C1142,Harbor Industries 143,Healthcare,West,60,2014-07-12
+C1143,Northfield Partners 144,Technology,Southwest,30,2015-09-07
+C1144,Northfield Products 145,Technology,Southeast,30,2021-12-03
+C1145,Northfield Industries 146,Healthcare,Southeast,30,2022-02-10
+C1146,Harbor Group 147,Construction,Northeast,45,2014-01-12
+C1147,Keystone Industries 148,Healthcare,Southeast,60,2015-11-02
+C1148,Frontier Group 149,Food & Beverage,Southwest,30,2020-11-21
+C1149,Trident Holdings 150,Industrial,Southeast,45,2014-01-17
