@@ -2,23 +2,23 @@
 
 from pathlib import Path
 
-from adjustment_quality import analyze_adjustment_quality
-from customer_analysis import analyze_customers
-from data_cleaning import clean_data
-from data_validation import load_data
-from ebitda_analysis import analyze_ebitda
-from gl_reconciliation import reconcile_gl
-from gross_margin_analysis import analyze_gross_margin
-from headcount_payroll import analyze_payroll
-from kpi_summary import build_kpi_summary
-from qoe_adjustments import calculate_adjusted_ebitda
-from revenue_trends import analyze_revenue
-from automated_findings import generate_findings
+from src.adjustment_quality import analyze_adjustment_quality
+from src.customer_analysis import analyze_customers
+from src.data_cleaning import clean_data
+from src.data_validation import load_data
+from src.ebitda_analysis import analyze_ebitda
+from src.gl_reconciliation import reconcile_gl
+from src.gross_margin_analysis import analyze_gross_margin
+from src.headcount_payroll import analyze_payroll
+from src.kpi_summary import build_kpi_summary
+from src.qoe_adjustments import calculate_adjusted_ebitda
+from src.revenue_trends import analyze_revenue
+from src.automated_findings import generate_findings
 
 
 def run_analysis(data_dir=None):
-    """Return the analysis tables by section, using CSVs beside this file by default."""
-    data_dir = Path(__file__).resolve().parent if data_dir is None else Path(data_dir)
+    """Return the analysis tables by section, using CSVs in the data directory by default."""
+    data_dir = Path(__file__).resolve().parent / "data" if data_dir is None else Path(data_dir)
     data = load_data(data_dir)
     cleaned = clean_data(data["gl"], data["cs"], data["emp"], data["adj"])
     reconciliation = reconcile_gl(cleaned["gl_clean"], data["mf"])
@@ -60,7 +60,7 @@ def run_analysis(data_dir=None):
 
 
 if __name__ == "__main__":
-    from final_qoe_report import create_final_qoe_report
+    from src.final_qoe_report import create_final_qoe_report
 
     results = run_analysis()
     report = create_final_qoe_report(results, Path(__file__).resolve().parent / "outputs")
